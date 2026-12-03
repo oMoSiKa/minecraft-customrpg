@@ -2,7 +2,7 @@
 
 北辰 rpg 子服（Purpur 26.3，Java 25）的 RPG 插件。1 个核心插件 + 13 个增补插件，都在这一个仓库里，一条命令全部编译。
 
-依据：`d:\AI工作区\MCrpg服务器\CustomRPG-设计文档-v1.1.md`（计划书）与 `d:\AI工作区\MCrpg服务器\CustomRPG-任务包\`（任务包与决策记录）。
+依据：`d:\AI工作区\MCrpg服务器\CustomRPG-设计文档-v1.2.md`（计划书）与 `d:\AI工作区\MCrpg服务器\CustomRPG-任务包\`（任务包与决策记录）。
 
 ## 目录与插件
 
