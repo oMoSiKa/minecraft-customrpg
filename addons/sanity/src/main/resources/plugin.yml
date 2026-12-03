@@ -5,4 +5,4 @@ main: com.customrpg.addon.sanity.SanityPlugin
 api-version: '26.3'
 description: CustomRPG 增补插件：理智、意志检定与美德
 depend: [CustomRPG-Core]
-softdepend: [WorldGuard]
+softdepend: [WorldGuard, CraftEngine]
