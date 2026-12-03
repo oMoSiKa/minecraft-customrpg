@@ -1,0 +1,7 @@
+# CustomRPG-Lottery 插件描述。name、main、depend 不得修改（DP01 细则）。
+name: CustomRPG-Lottery
+version: '${version}'
+main: com.customrpg.addon.lottery.LotteryPlugin
+api-version: '26.3'
+description: CustomRPG 增补插件：抽奖
+depend: [CustomRPG-Core]

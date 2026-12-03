@@ -1,0 +1,8 @@
+# CustomRPG-Trade 插件描述。name、main、depend 不得修改（DP01 细则）。
+name: CustomRPG-Trade
+version: '${version}'
+main: com.customrpg.addon.trade.TradePlugin
+api-version: '26.3'
+description: CustomRPG 增补插件：面对面交易
+depend: [CustomRPG-Core]
+softdepend: [LuckPerms]

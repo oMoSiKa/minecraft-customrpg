@@ -1,0 +1,8 @@
+# CustomRPG-HUD 插件描述。name、main、depend 不得修改（DP01 细则）。
+name: CustomRPG-HUD
+version: '${version}'
+main: com.customrpg.addon.hud.HudPlugin
+api-version: '26.3'
+description: CustomRPG 增补插件：悬浮 HUD、飘字回退、多色心形
+depend: [CustomRPG-Core]
+softdepend: [packetevents, CraftEngine, CustomRPG-Sanity]

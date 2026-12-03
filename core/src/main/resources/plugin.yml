@@ -1,0 +1,11 @@
+# CustomRPG-Core 插件描述。name、main、depend 不得修改（DP01 细则）。
+name: CustomRPG-Core
+version: '${version}'
+main: com.customrpg.CustomRpgCorePlugin
+api-version: '26.3'
+description: CustomRPG 核心插件：伤害管线、属性、生命与状态、物品、结算中心、菜单框架、基础对接、日志审计
+softdepend: [CraftEngine, MythicMobs, WorldGuard, packetevents, PlaceholderAPI, LuckPerms, BetterModel]
+commands:
+  crpg:
+    description: CustomRPG 主命令（增补插件的子命令都挂在这里，DP71）
+    aliases: [rpg]
