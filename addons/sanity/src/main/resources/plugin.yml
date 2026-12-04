@@ -1,8 +1,10 @@
-# CustomRPG-Sanity 插件描述。name、main、depend 不得修改（DP01 细则）。
+# CustomRPG-Sanity 插件描述。name、main、depend 不得修改（DP01 细则、DP85）。
 name: CustomRPG-Sanity
 version: '${version}'
 main: com.customrpg.addon.sanity.SanityPlugin
 api-version: '26.3'
 description: CustomRPG 增补插件：理智、意志检定与美德
+authors: [oMoSiKa]
+website: https://github.com/oMoSiKa/custom-rpg
 depend: [CustomRPG-Core]
 softdepend: [WorldGuard, CraftEngine]

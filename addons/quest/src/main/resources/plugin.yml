@@ -1,8 +1,10 @@
-# CustomRPG-Quest 插件描述。name、main、depend 不得修改（DP01 细则）。
+# CustomRPG-Quest 插件描述。name、main、depend 不得修改（DP01 细则、DP85）。
 name: CustomRPG-Quest
 version: '${version}'
 main: com.customrpg.addon.quest.QuestPlugin
 api-version: '26.3'
 description: CustomRPG 增补插件：通用任务与新手装备任务
+authors: [oMoSiKa]
+website: https://github.com/oMoSiKa/custom-rpg
 depend: [CustomRPG-Core]
 softdepend: [MythicMobs, WorldGuard, CustomRPG-Dungeon]

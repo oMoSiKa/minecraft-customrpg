@@ -1,7 +1,9 @@
-# CustomRPG-Redeem 插件描述。name、main、depend 不得修改（DP01 细则）。
+# CustomRPG-Redeem 插件描述。name、main、depend 不得修改（DP01 细则、DP85）。
 name: CustomRPG-Redeem
 version: '${version}'
 main: com.customrpg.addon.redeem.RedeemPlugin
 api-version: '26.3'
 description: CustomRPG 增补插件：兑换码
+authors: [oMoSiKa]
+website: https://github.com/oMoSiKa/custom-rpg
 depend: [CustomRPG-Core]

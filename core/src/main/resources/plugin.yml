@@ -1,11 +1,93 @@
-# CustomRPG-Core 插件描述。name、main、depend 不得修改（DP01 细则）。
+# CustomRPG-Core 插件描述。name、main、depend 不得修改（DP01 细则、DP85）。
 name: CustomRPG-Core
 version: '${version}'
 main: com.customrpg.CustomRpgCorePlugin
 api-version: '26.3'
 description: CustomRPG 核心插件：伤害管线、属性、生命与状态、物品、结算中心、菜单框架、基础对接、日志审计
+authors: [oMoSiKa]
+website: https://github.com/oMoSiKa/custom-rpg
 softdepend: [CraftEngine, MythicMobs, WorldGuard, packetevents, PlaceholderAPI, LuckPerms, BetterModel]
 commands:
   crpg:
     description: CustomRPG 主命令（增补插件的子命令都挂在这里，DP71）
     aliases: [rpg]
+    usage: /crpg
+permissions:
+  customrpg.use:
+    default: true
+    description: 使用个人 RPG 面板、HUD、待领取箱与流水查询
+  customrpg.craft:
+    default: true
+    description: 使用制作、升阶、镶嵌与分解
+  customrpg.storage:
+    default: true
+    description: 打开个人仓库
+  customrpg.shop:
+    default: true
+    description: 使用系统商店与点券商城
+  customrpg.trade:
+    default: true
+    description: 发起面对面交易
+  customrpg.market:
+    default: true
+    description: 使用交易行
+  customrpg.pay.gold:
+    default: true
+    description: 转账金币
+  customrpg.trade.points:
+    default: false
+    description: 在转账、面对面交易与交易行中使用点券（双方均需持有）
+  customrpg.redeem:
+    default: true
+    description: 核销兑换码
+  customrpg.dungeon:
+    default: true
+    description: 进入副本
+  customrpg.combo.edit:
+    default: false
+    description: 编辑自己武器的连招编排
+  customrpg.lottery:
+    default: true
+    description: 使用抽奖页面
+  customrpg.storage.vip1:
+    default: false
+    description: 解锁仓库第 6 号权限背包槽
+  customrpg.storage.vip2:
+    default: false
+    description: 解锁仓库第 7 号权限背包槽
+  customrpg.admin:
+    default: op
+    description: CustomRPG 管理员权限总节点
+    children:
+      customrpg.admin.reload: true
+      customrpg.admin.item: true
+      customrpg.admin.eco: true
+      customrpg.admin.code: true
+      customrpg.admin.debug: true
+      customrpg.admin.vital: true
+      customrpg.admin.audit: true
+      customrpg.admin.lottery: true
+  customrpg.admin.reload:
+    default: op
+    description: 热重载 CustomRPG 配置
+  customrpg.admin.item:
+    default: op
+    description: 发放指定 RPG 物品
+  customrpg.admin.eco:
+    default: op
+    description: 调整玩家金币或点券余额
+  customrpg.admin.code:
+    default: op
+    description: 生成与管理兑换码
+  customrpg.admin.debug:
+    default: op
+    description: 开关调试输出（如伤害管线逐步打印）
+  customrpg.admin.vital:
+    default: op
+    description: 调试修改玩家理智等生命状态
+  customrpg.admin.audit:
+    default: op
+    description: 查询管理员操作审计
+  customrpg.admin.lottery:
+    default: op
+    description: 管理奖池开关、权重、保底与玩家保底计数

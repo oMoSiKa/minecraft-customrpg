@@ -1,8 +1,10 @@
-# CustomRPG-Actions 插件描述。name、main、depend 不得修改（DP01 细则）。
+# CustomRPG-Actions 插件描述。name、main、depend 不得修改（DP01 细则、DP85）。
 name: CustomRPG-Actions
 version: '${version}'
 main: com.customrpg.addon.actions.ActionsPlugin
 api-version: '26.3'
 description: CustomRPG 增补插件：动作与连招
+authors: [oMoSiKa]
+website: https://github.com/oMoSiKa/custom-rpg
 depend: [CustomRPG-Core]
 softdepend: [BetterModel]

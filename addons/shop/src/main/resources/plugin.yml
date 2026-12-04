@@ -1,8 +1,10 @@
-# CustomRPG-Shop 插件描述。name、main、depend 不得修改（DP01 细则）。
+# CustomRPG-Shop 插件描述。name、main、depend 不得修改（DP01 细则、DP85）。
 name: CustomRPG-Shop
 version: '${version}'
 main: com.customrpg.addon.shop.ShopPlugin
 api-version: '26.3'
 description: CustomRPG 增补插件：系统商店、商城、NPC 商店
+authors: [oMoSiKa]
+website: https://github.com/oMoSiKa/custom-rpg
 depend: [CustomRPG-Core]
 softdepend: [MythicMobs, CustomRPG-Sanity]

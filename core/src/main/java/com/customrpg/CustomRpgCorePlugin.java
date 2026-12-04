@@ -1,5 +1,8 @@
 package com.customrpg;
 
+import com.customrpg.core.CrpgCommand;
+import java.util.Objects;
+import org.bukkit.command.PluginCommand;
 import org.bukkit.plugin.java.JavaPlugin;
 
 /**
@@ -12,9 +15,16 @@ public final class CustomRpgCorePlugin extends JavaPlugin {
 
     @Override
     public void onEnable() {
+        PluginCommand command = Objects.requireNonNull(
+                getCommand("crpg"), "plugin.yml 未声明 crpg 命令");
+        CrpgCommand executor = new CrpgCommand(this);
+        command.setExecutor(executor);
+        command.setTabCompleter(executor);
+        getLogger().info("CustomRPG-Core " + getPluginMeta().getVersion() + " 已启用（工程骨架）");
     }
 
     @Override
     public void onDisable() {
+        getLogger().info("CustomRPG-Core 已关闭");
     }
 }

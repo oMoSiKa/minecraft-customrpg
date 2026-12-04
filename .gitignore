@@ -6,3 +6,8 @@ out/
 .vscode/
 *.log
 run/
+.env
+*.hprof
+logs/
+crash-reports/
+.DS_Store
