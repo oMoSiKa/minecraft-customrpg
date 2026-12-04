@@ -34,7 +34,7 @@ jobs:
       - name: Upload plugin jars
         uses: actions/upload-artifact@v7
         with:
-          name: custom-rpg-plugins
+          name: minecraft-customrpg-plugins
           path: |
             core/build/libs/*.jar
             addons/*/build/libs/*.jar

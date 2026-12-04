@@ -5,6 +5,6 @@ main: com.customrpg.addon.storage.StoragePlugin
 api-version: '26.3'
 description: CustomRPG 增补插件：个人仓库
 authors: [oMoSiKa]
-website: https://github.com/oMoSiKa/custom-rpg
+website: https://github.com/oMoSiKa/minecraft-customrpg
 depend: [CustomRPG-Core]
 softdepend: [LuckPerms]

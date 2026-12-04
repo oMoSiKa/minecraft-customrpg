@@ -5,6 +5,6 @@ main: com.customrpg.addon.shop.ShopPlugin
 api-version: '26.3'
 description: CustomRPG 增补插件：系统商店、商城、NPC 商店
 authors: [oMoSiKa]
-website: https://github.com/oMoSiKa/custom-rpg
+website: https://github.com/oMoSiKa/minecraft-customrpg
 depend: [CustomRPG-Core]
 softdepend: [MythicMobs, CustomRPG-Sanity]

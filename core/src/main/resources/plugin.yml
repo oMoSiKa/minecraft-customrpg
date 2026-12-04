@@ -5,7 +5,7 @@ main: com.customrpg.CustomRpgCorePlugin
 api-version: '26.3'
 description: CustomRPG 核心插件：伤害管线、属性、生命与状态、物品、结算中心、菜单框架、基础对接、日志审计
 authors: [oMoSiKa]
-website: https://github.com/oMoSiKa/custom-rpg
+website: https://github.com/oMoSiKa/minecraft-customrpg
 softdepend: [CraftEngine, MythicMobs, WorldGuard, packetevents, PlaceholderAPI, LuckPerms, BetterModel]
 commands:
   crpg:

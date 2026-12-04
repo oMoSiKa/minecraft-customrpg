@@ -1,4 +1,4 @@
-# custom-rpg · CustomRPG 插件组
+# minecraft-customrpg · CustomRPG 插件组
 
 面向 Paper（纸端）26.3 / Java 25 的 RPG 插件组：1 个核心插件 + 13 个可选增补插件。
 核心负责属性、生命与状态、伤害管线、物品、结算、菜单、对接与审计；增补插件提供具体玩法。
@@ -114,7 +114,7 @@ addons/<插件>/build/libs/CustomRPG-<插件>-<版本>.jar
 ## 仓库结构
 
 ```text
-custom-rpg/
+minecraft-customrpg/
 ├─ core/                 CustomRPG-Core
 ├─ addons/               13 个增补插件
 ├─ gradle/wrapper/       Gradle Wrapper

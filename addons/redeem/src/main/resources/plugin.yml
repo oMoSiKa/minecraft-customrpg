@@ -5,5 +5,5 @@ main: com.customrpg.addon.redeem.RedeemPlugin
 api-version: '26.3'
 description: CustomRPG 增补插件：兑换码
 authors: [oMoSiKa]
-website: https://github.com/oMoSiKa/custom-rpg
+website: https://github.com/oMoSiKa/minecraft-customrpg
 depend: [CustomRPG-Core]
