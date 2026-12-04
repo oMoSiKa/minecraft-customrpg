@@ -32,7 +32,7 @@ jobs:
         run: ./gradlew build --no-daemon --stacktrace
 
       - name: Upload plugin jars
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: custom-rpg-plugins
           path: |
